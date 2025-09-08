@@ -31,8 +31,7 @@
     "OtherClientPlayerEntityAccessor",
     "ScreenMixin",
     "ShaderProgramAccessor",
-    "WorldRendererAccessor",
-    "TitleScreenMixin"
+    "WorldRendererAccessor"
   ],
   "injectors": {
     "defaultRequire": 1
